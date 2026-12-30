@@ -1,6 +1,6 @@
 import requests
 import json
-API_KEY = "sk-388154e8a27c40ba8471c1aca225ed9f"
+API_KEY = open("key.txt").read().strip()
 url = "https://api.deepseek.com/chat/completions"
 headers = {
     "Authorization": f"Bearer {API_KEY}",
